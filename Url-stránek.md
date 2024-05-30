@@ -1,10 +1,9 @@
 # Jak psát url?
 
-### Lze používat hashe nebo php query, je to jedno, s lomítkem i bez
+### Hashe nebo php query?
 * https://moravskyprekladac.pages.dev/#mapper#input=slovo
 * https://moravskyprekladac.pages.dev/?mapper&input=slovo
-* https://moravskyprekladac.pages.dev#mapper#input=slovo
-* https://moravskyprekladac.pages.dev?mapper&input=slovo
+<p>Rozdíl mezi hashy a php query je v tom, že php query je nadřazené, tedy obsahuje-li url oba (např. <a href="https://moravskyprekladac.pages.dev?mapper#subs">https://moravskyprekladac.pages.dev?mapper#subs</a>) tak primární je php query, avšak php query je trvalé, takže počas prohlížení stránky se přiřazuje i k php query hashe</p>
 
 ### Všchny url
 * Jazyk v mapě https://moravskyprekladac.pages.dev?mapper&input=slovo
