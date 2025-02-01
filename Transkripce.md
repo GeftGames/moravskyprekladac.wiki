@@ -18,7 +18,8 @@ Transkripce je zápis zvukové podoby pomocí symbolů. Existuje mnoho typů zá
 * je stejná jako Česká fonetická, kromě pár výjimek
 * místo ch je x
 
-## IPA
+## IPA, zjednodušená
+* není přesná IPA, je zjednodušená, protože je vygenerovaná mechanicky 
 * [Wikipedie - Mezinárodní fonetická abeceda](https://cs.wikipedia.org/wiki/Mezin%C3%A1rodn%C3%AD_fonetick%C3%A1_abeceda)
 
 ## Slezská Slabikářová spřežková
