@@ -49,3 +49,7 @@ Transkripce je zápis zvukové podoby pomocí symbolů. Existuje mnoho typů zá
 
 ## Hlaholice
 
+***
+(možná přibude)
+* Steuerův pravopis
+
