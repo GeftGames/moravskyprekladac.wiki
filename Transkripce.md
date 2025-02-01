@@ -4,6 +4,7 @@ Transkripce je zápis zvukové podoby pomocí symbolů. Existuje mnoho typů zá
 # Typy transkripcí
 ## Česká obvyklá
 * běžně používaná k zápisu češtiny, hanáčtiny (i horské, podhorácké, ...), valaštiny, slováckého nářečí, laštiny
+* Výchozí, protože je nejčastěji používaná
 
 ## Česká zjednodušená
 * vhodná pro neznalé nářečí, pro jednoduchou orientaci, lehce se čte
