@@ -31,7 +31,7 @@ Transkripce je zápis zvukové podoby pomocí symbolů. Existuje mnoho typů zá
 * tak jak psal Óndra Łysohorsky
 * Pozn. Nevím o jaké é se jedná (př. sérdco), laši ho normálně nepoužívají, všude je e. Je to dlouhé é nebo přehlasované?? U móvim tam je přehlasované, to je mi jasné.
 
-## ÚSM
+## ÚJM
 * viz důvodová argumentace
 
 ## Systémová
