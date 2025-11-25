@@ -4,7 +4,7 @@
 - Jsme s kvalitou překladu transparentní. (Q) s číslem označuje kvalitu překladu. Číslo udává odhad % počtu dobře přeložených slov ze všech. se pohybuje od 0 do 99, přičemž větší znamená lepší kvalitu překladu.
 
 # Technicky jak funguje
-Bohužel v našem případě nešlo použít k překládání umělou inteligenci (AI), neboť jsme měli nedostatek vstupních dat a také jsou různě formátovaná (různé přepisy) či nezdigitalizovaná (rastrová). Překlad probíhá offline, pomocí JavaSkriptu.
+Bohužel v našem případě nešlo použít k překládání umělou inteligenci (AI), neboť jsme měli nedostatek vstupních dat k natrénování (potřeba aspoň tak 2 knihy na AI překlad) a také jsou různě formátovaná (různé přepisy) či nezdigitalizovaná (rastrová). Překlad probíhá offline, pomocí JavaSkriptu.
 ## Skupiny slov
 1. je-li věta v databázi nalezená, nahradí se tou v databázi
 2. je-li fráze v databázi nalezená, nahradí se tou v databázi
