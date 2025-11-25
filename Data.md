@@ -8,3 +8,7 @@ Starší data nemusí být zdrojována, pracuje se na ozdrojování starých dat
 # Zdroje
 Data jsou především z publikací (knih, periodik, web slovníků obcí), dále od informátorů. 
 V případě, že by byl nějaký zdroj použit některým z pracovníků neoprávněně, kontaktuje nás.
+
+# databáze 
+- Aplikace .exe [](https://github.com/GeftGames/TranslatorWritter)
+- plán asi v5 html/php/js/mysql [databázový systém](https://github.com/GeftGames/moravskyprekladac-database)
