@@ -1,3 +1,9 @@
+# Nastavení
+- Nastavená transkripce (v menu nastavení) je aplikována na celou mapu.
+- Upřesnění slova (typ slova, číslo, pád) viz inspirace v návrhách
+- více nastavení v **Rozšířená tvorba map**
+- Možná přibude možnost změnit pozadí vygenerovaných map. (např nářeční podle Bartoše, ...)
+
 # Technický popis
 Vzhledem k tomu že data jsou struktována, každý překlad je Geograficky označen (GPS), tak se dá poměrně lehce vytvořit generátor map.
 Generování probíhá na principu prohledání databáze nářečních slov, frází, ... a následného lokálního generování <canvas> obrázku pomocí prohlížeče (javascriptu).
