@@ -7,7 +7,6 @@ Starší data nemusí být zdrojována, pracuje se na ozdrojování starých dat
 
 # Zdroje
 Data jsou především z publikací (knih, periodik, web slovníků obcí), dále od informátorů. 
-V případě, že by byl nějaký zdroj použit některým z pracovníků neoprávněně, kontaktuje nás.
 
 # databáze 
 - Aplikace .exe [TranslatorWritter](https://github.com/GeftGames/TranslatorWritter)
